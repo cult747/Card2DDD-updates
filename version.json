@@ -3,6 +3,6 @@
   "exe_url": "https://raw.githubusercontent.com/cult747/Card2DDD-updates/main/Card2DDD.exe",
   "exe_sha256": "",
   "updater_url": "https://raw.githubusercontent.com/cult747/Card2DDD-updates/main/Card2DDD_Updater.exe",
-  "updater_sha256": "",
+  "updater_sha256": "f5fe8eb06bd13343a57377ce18670493f2a034924c3ef053e4b895cac9e489e3",
   "changelog": "Тестовый релиз для проверки обновления"
 }
