@@ -1,0 +1,8 @@
+{
+  "version": "1.0.1",
+  "exe_url": "https://raw.githubusercontent.com/cult747/Card2DDD-updates/main/Card2DDD.exe",
+  "exe_sha256": "",
+  "updater_url": "https://raw.githubusercontent.com/cult747/Card2DDD-updates/main/Card2DDD_Updater.exe",
+  "updater_sha256": "",
+  "changelog": "Тестовый релиз для проверки обновления"
+}
